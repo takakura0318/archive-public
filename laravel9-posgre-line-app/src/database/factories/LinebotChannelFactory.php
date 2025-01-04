@@ -26,6 +26,7 @@ class LinebotChannelFactory extends Factory
             'channel_id' => 0,
             'name' => $this->faker->name(),
             'channel_secret' => 'REDACTED',
+            'access_token' => 'REDACTED',
         ];
     }
 }
