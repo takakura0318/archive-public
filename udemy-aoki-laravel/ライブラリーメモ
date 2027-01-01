@@ -1,0 +1,24 @@
+■デバッグバー
+    composer require barryvdh/laravel-debugbar
+
+■Laravel Breezeのインストール
+    composer require laravel/breeze "1.*" --dev
+
+    php artisan breeze:install
+
+    cd src
+    
+    npm install && npm run dev
+
+    npm install tailwindcss --save-dev
+■画像リサイズ
+    composer require intervention/image
+
+■マイクロモーダル
+    npm install micromodal --save
+
+■スワイプ(https://swiperjs.com/get-started)
+    npm install swiper@6.7.0
+
+■Stripe 決済
+    composer require stripe/stripe-php
